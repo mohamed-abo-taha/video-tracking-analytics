@@ -1,0 +1,5 @@
+# torch/torchvision come with ultralytics (already installed with CUDA on this machine).
+ultralytics
+opencv-python
+lapx
+numpy
